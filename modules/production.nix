@@ -93,7 +93,7 @@ in
       };
     };
 
-    production.apps = [ "chrome" "google-drive" ];
+    production.apps = [ "chrome" "google-drive" "folge" ];
     environment.systemPackages = [ pkgs.git ];
 
     # --- Never sleep, never lock ----------------------------------------------

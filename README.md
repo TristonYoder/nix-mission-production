@@ -29,7 +29,7 @@ the deploy keys builds every machine and pushes it over SSH.
 
 Current fleet:
 
-| Host | Role | Apps (plus Chrome and Google Drive everywhere) |
+| Host | Role | Apps (plus Chrome, Google Drive and Folge everywhere) |
 |---|---|---|
 | west-cg5hs (hot spare, .95) | cg | Desktop Video, Dante Virtual Soundcard, ProPresenter, Resolume Arena |
 | west-cg1, west-cg2 (.91, .92) | cg | Desktop Video, Dante Virtual Soundcard, ProPresenter |
