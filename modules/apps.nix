@@ -132,6 +132,17 @@ let
       };
     };
 
+    # Folge (folge.me): step-by-step guides from screen clicks. Signed and
+    # notarized arm64 build from the vendor's DMG; bump url and hash together
+    # (hash: sha256 of the DMG, SRI form, as in nix-store prefetch-file).
+    folge = {
+      dmg = {
+        url = "https://cdn.folge.me/Folge-1.41.0-arm64.dmg";
+        hash = "sha256-k5tAqct8jz+/ZvctnHGz5+7HTZhygcLZ2E3VWhR4Mdc=";
+        app = "Folge.app";
+      };
+    };
+
     # The pager. Its settings: modules/pager.nix. Off the Dock: it lives in the
     # menu bar.
     "13-years-pager" = {
