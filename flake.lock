@@ -133,15 +133,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1794784278,
-        "narHash": "sha256-Gx1X6aL8qVbXmGKCsKXeo/39hBwHO2Txs5/QT0fGpvY=",
+        "lastModified": 1797378140,
+        "narHash": "sha256-0TyRB8XZ5a99kntVHoWngYoiF5lnuCwm8adJhDYUjFo=",
         "owner": "TristonYoder",
         "repo": "resolume-effects",
-        "rev": "0de9faa9284bb50d311eb39f31ce81b2390175dc",
+        "rev": "46d66568bde1e4e50329b42b8c900482a9b9b82f",
         "type": "github"
       },
       "original": {
         "owner": "TristonYoder",
+        "ref": "v2.1.0",
         "repo": "resolume-effects",
         "type": "github"
       }

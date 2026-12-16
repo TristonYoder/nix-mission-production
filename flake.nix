@@ -21,8 +21,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # Our FFGL plugins for Resolume (Lyric Flip) + the matching ProPresenter theme.
+    # Pinned to a release tag: bump the tag to take a new release.
     resolume-effects = {
-      url = "github:TristonYoder/resolume-effects";
+      url = "github:TristonYoder/resolume-effects/v2.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
