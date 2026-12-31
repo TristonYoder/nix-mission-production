@@ -33,6 +33,41 @@
       # behind. Remove those with their vendor uninstallers.
       "/Applications/Frame.io Transfer.app"
       "/Applications/13 Years Pager.app"
+
+      # Leftover personal apps from the previous account on flypack-1: Adobe
+      # Creative Cloud + Lightroom, Google Drive web shortcuts, and the Chrome
+      # Remote Desktop host uninstaller (its host was removed with its own
+      # headless uninstaller). Google's updater stays: Chrome and Drive use it.
+      "/Applications/Adobe Creative Cloud"
+      "/Applications/Adobe Lightroom Classic"
+      "/Applications/Utilities/Adobe Application Manager"
+      "/Applications/Utilities/Adobe Creative Cloud"
+      "/Applications/Utilities/Adobe Creative Cloud Experience"
+      "/Applications/Utilities/Adobe Genuine Service"
+      "/Applications/Utilities/Adobe Installers"
+      "/Applications/Utilities/Adobe Sync"
+      "/Applications/Google Docs.app"
+      "/Applications/Google Sheets.app"
+      "/Applications/Google Slides.app"
+      "/Applications/Chrome Remote Desktop Host Uninstaller.app"
+      "/Library/Application Support/Adobe"
+      "/Library/Application Support/regid.1986-12.com.adobe"
+      "/Library/LaunchAgents/com.adobe.AdobeCreativeCloud.plist"
+      "/Library/LaunchAgents/com.adobe.AdobeDesktopService.plist"
+      "/Library/LaunchAgents/com.adobe.ccxprocess.plist"
+      "/Library/LaunchAgents/com.adobe.GC.AGM.plist"
+      "/Library/LaunchAgents/com.adobe.GC.Invoker-1.0.plist"
+      "/Library/LaunchDaemons/com.adobe.acc.installer.v2.plist"
+      "/Library/LaunchDaemons/com.adobe.agsservice.plist"
+      "/Library/PrivilegedHelperTools/com.adobe.acc.installer.v2"
+      "/Users/${config.system.primaryUser}/Library/Application Support/Adobe"
+      "/Users/${config.system.primaryUser}/Library/Application Support/com.adobe.dunamis"
+      "/Users/${config.system.primaryUser}/Library/Containers/com.adobe.accmac.ACCFinderSync"
+      "/Users/${config.system.primaryUser}/Library/Application Scripts/Adobe-Hub-App"
+      "/Users/${config.system.primaryUser}/Library/Application Scripts/com.adobe.accmac.ACCFinderSync"
+      "/Users/${config.system.primaryUser}/Library/Application Scripts/com.adobe.accmac.explinder"
+      "/Users/${config.system.primaryUser}/Library/LaunchAgents/com.adobe.ccxprocess.plist"
+      "/Users/${config.system.primaryUser}/Library/LaunchAgents/com.adobe.GC.Invoker-1.0.plist"
     ];
 
     # No desktop widgets, and clicking the wallpaper doesn't sweep every
