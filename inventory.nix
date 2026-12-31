@@ -118,5 +118,13 @@
     lighting = { role = "lighting"; };
     service-director = { role = "service-director"; };
     video = { role = "video"; };
+    # Fly Mac 1, on Staff WiFi until it gets a production assignment. Leave WiFi
+    # alone so the production network doesn't pull it off this address mid-deploy.
+    flypack-1 = {
+      role = "generic";
+      function = "Fly Mac 1";
+      address = "192.168.50.196";
+      config = { production.wifi.mode = "unmanaged"; };
+    };
   };
 }
