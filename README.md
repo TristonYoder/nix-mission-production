@@ -39,7 +39,7 @@ Current fleet:
 | service-director | service-director | ATEM Software Control, Dante Controller |
 | video | video | ATEM Software Control |
 | lighting | — | TBD |
-| flypack-1 (Fly Mac 1, laptop, .196 on Staff WiFi) | generic | — |
+| flypack-1 (Flex Production Mac, laptop, .196 on Staff WiFi) | generic | — |
 
 ## Deploying
 

@@ -124,7 +124,7 @@
     flypack-1 = {
       role = "generic";
       deviceType = "laptop";
-      function = "Fly Mac 1";
+      function = "Flex Production Mac";
       address = "192.168.50.196";
       config = { production.wifi.mode = "unmanaged"; };
     };
