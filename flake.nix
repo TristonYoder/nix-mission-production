@@ -48,6 +48,7 @@
             ./roles/${host.role}.nix
             {
               production.hostName = name;
+              production.deviceType = host.deviceType or "desktop";
               production.apps = host.apps or [ ];
               production.network.ip = host.ip or null;
               system.configurationRevision = self.rev or self.dirtyRev or null;

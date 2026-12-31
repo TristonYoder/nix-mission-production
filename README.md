@@ -7,7 +7,7 @@ the deploy keys builds every machine and pushes it over SSH.
 
 | Path | What lives there |
 |---|---|
-| `inventory.nix` | **Start here.** Every host, its role and apps, the operator user, deploy keys, blackout windows. |
+| `inventory.nix` | **Start here.** Every host, its role, device type (`desktop`/`laptop`) and apps, the operator user, deploy keys, blackout windows. |
 | `roles/` | What a kind of machine needs (`cg`, `audio`, `video`, `lighting`, `service-director`, `generic`). |
 | `modules/production.nix` | Baseline for every Mac: name, operator account, key-only SSH, never sleep, no auto-updates. |
 | `modules/apps.nix` | App catalog: the only place that knows how an app is installed. |
@@ -39,7 +39,7 @@ Current fleet:
 | service-director | service-director | ATEM Software Control, Dante Controller |
 | video | video | ATEM Software Control |
 | lighting | — | TBD |
-| flypack-1 (Fly Mac 1, .196 on Staff WiFi) | generic | — |
+| flypack-1 (Fly Mac 1, laptop, .196 on Staff WiFi) | generic | — |
 
 ## Deploying
 
@@ -70,7 +70,8 @@ Current fleet:
 
 **From the deploy Mac:**
 
-1. Add it to `hosts` in `inventory.nix` and commit.
+1. Add it to `hosts` in `inventory.nix` with its `role` and `deviceType`
+   (`"desktop"` by default, `"laptop"` for a MacBook), and commit.
 2. Run:
 
    ```bash

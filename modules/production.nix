@@ -18,6 +18,12 @@ in
       default = lib.toUpper (lib.replaceStrings [ "-" ] [ " " ] cfg.hostName);
       description = "Human-facing name shown on the wallpaper.";
     };
+
+    deviceType = lib.mkOption {
+      type = lib.types.enum [ "desktop" "laptop" ];
+      default = "desktop";
+      description = "Hardware form factor from inventory.nix; laptops don't support restart-after-power-failure.";
+    };
   };
 
   config = {
@@ -105,7 +111,9 @@ in
       display = "never";
       harddisk = "never";
     };
-    power.restartAfterPowerFailure = true;
+    # Not supported on laptops (nix-darwin's activation check rejects any
+    # non-null value, even `false`).
+    power.restartAfterPowerFailure = lib.mkIf (cfg.deviceType == "desktop") true;
 
     system.defaults.screensaver.askForPassword = false;
     system.defaults.CustomUserPreferences = {

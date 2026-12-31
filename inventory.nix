@@ -56,12 +56,13 @@
     {           name = "Production Control - WiFi"; subnet = "192.168.100.0/24"; }
   ];
 
-  # role:  file in ./roles
-  # apps:  extra apps from the catalog in modules/apps.nix (added to the role's)
-  # label: computer name (default: name upper-cased, "-" -> " ")
+  # role:       file in ./roles
+  # deviceType: "desktop" (default) or "laptop"; laptops skip desktop-only settings
+  # apps:       extra apps from the catalog in modules/apps.nix (added to the role's)
+  # label:      computer name (default: name upper-cased, "-" -> " ")
   # location, function: lines on the wallpaper card (function defaults to label)
-  # ip:    static address on the production network (see `network` above)
-  # config: optional inline nix-darwin module for one-off overrides
+  # ip:         static address on the production network (see `network` above)
+  # config:     optional inline nix-darwin module for one-off overrides
   # Machines are reached at `address`, else `ip`, else <name>.local.
   hosts = {
     # Hot spare: carries every CG app so it can stand in for any of them.
@@ -122,6 +123,7 @@
     # alone so the production network doesn't pull it off this address mid-deploy.
     flypack-1 = {
       role = "generic";
+      deviceType = "laptop";
       function = "Fly Mac 1";
       address = "192.168.50.196";
       config = { production.wifi.mode = "unmanaged"; };
